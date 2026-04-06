@@ -51,7 +51,8 @@ The method combines:
     │   ├── picard_100d_exp2_halfmc.py       #   Setting B, unrelaxed (η=1.0, M=512)
     │   └── picard_100d_exp2_halfmc_relax.py #   Setting B, relaxed (η=0.7, M=512)
     └── convergence/                # Convergence order tests
-        └── convergence_test.py     #   Parameterized script for ds/M sweeps
+        ├── convergence_test.py     #   Setting A: parameterized script for ds/M sweeps
+        └── convergence_test_B.py   #   Setting B: parameterized script for ds/M sweeps
 ```
 
 ## Problem Settings
